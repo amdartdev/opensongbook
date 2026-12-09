@@ -1,0 +1,370 @@
+{
+  "format": "open-hymnal.collection.v1",
+  "id": "en_christmas_carols",
+  "title": "Traditional Christmas Carols",
+  "abbreviation": "TCC",
+  "language": "en",
+  "description": "Classic public-domain Christmas carols celebrating the Incarnation with verified historical lyrics and optional chords.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-09T05:45:41Z",
+  "maintainers": [
+    "Community Contributors"
+  ],
+  "songCount": 6,
+  "songs": [
+    {
+      "id": "en_christmas_carols_silent_night",
+      "slug": "silent-night",
+      "number": 1,
+      "title": "Silent Night",
+      "subtitle": "Stille Nacht",
+      "authors": [
+        "Joseph Mohr",
+        "John Freeman Young (trans.)"
+      ],
+      "composers": [
+        "Franz Xaver Gruber"
+      ],
+      "year": 1863,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Sunday School Service and Tune Book (1863)",
+      "musicalKey": "C",
+      "tempo": 66,
+      "timeSignature": "6/8",
+      "tags": [
+        "christmas",
+        "nativity",
+        "peace",
+        "carol"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[C]Silent night, holy night!\n[G]All is calm, [C]all is bright\n[F]Round yon Virgin, [C]Mother and Child,\n[F]Holy Infant, so [C]tender and mild,\n[G]Sleep in heavenly [Am]peace,\n[C]Sleep in [G]heavenly [C]peace.",
+          "cleanLyrics": "Silent night, holy night!\nAll is calm, all is bright\nRound yon Virgin, Mother and Child,\nHoly Infant, so tender and mild,\nSleep in heavenly peace,\nSleep in heavenly peace."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[C]Silent night, holy night!\n[G]Shepherds quake [C]at the sight;\n[F]Glories stream from [C]heaven afar,\n[F]Heavenly hosts sing [C]Alleluia!\n[G]Christ the Savior is [Am]born!\n[C]Christ the [G]Savior is [C]born!",
+          "cleanLyrics": "Silent night, holy night!\nShepherds quake at the sight;\nGlories stream from heaven afar,\nHeavenly hosts sing Alleluia!\nChrist the Savior is born!\nChrist the Savior is born!"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[C]Silent night, holy night!\n[G]Son of God, [C]love's pure light\n[F]Radiant beams from [C]Thy holy face,\n[F]With the dawn of re[C]deeming grace,\n[G]Jesus, Lord, at Thy [Am]birth,\n[C]Jesus, [G]Lord, at Thy [C]birth.",
+          "cleanLyrics": "Silent night, holy night!\nSon of God, love's pure light\nRadiant beams from Thy holy face,\nWith the dawn of redeeming grace,\nJesus, Lord, at Thy birth,\nJesus, Lord, at Thy birth."
+        }
+      ]
+    },
+    {
+      "id": "en_christmas_carols_joy_to_the_world",
+      "slug": "joy-to-the-world",
+      "number": 2,
+      "title": "Joy to the World",
+      "subtitle": "Antioch",
+      "authors": [
+        "Isaac Watts"
+      ],
+      "composers": [
+        "Lowell Mason"
+      ],
+      "year": 1719,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Psalms of David Imitated in the Language of the New Testament (1719)",
+      "musicalKey": "D",
+      "tempo": 108,
+      "timeSignature": "2/4",
+      "tags": [
+        "christmas",
+        "joy",
+        "psalm-98",
+        "carol"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Joy to the world! The [A]Lord is [D]come;\nLet [G]earth re[A]ceive her [D]King;\nLet every heart pre[G]pare Him [D]room,\nAnd heaven and nature sing,\nAnd [A]heaven and nature sing,\nAnd [D]heaven, and [G]heaven, and [A]nature [D]sing.",
+          "cleanLyrics": "Joy to the world! The Lord is come;\nLet earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing,\nAnd heaven and nature sing,\nAnd heaven, and heaven, and nature sing."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Joy to the earth! The [A]Savior [D]reigns;\nLet [G]men their [A]songs em[D]ploy;\nWhile fields and floods, rocks, [G]hills, and [D]plains\nRepeat the sounding joy,\nRe[A]peat the sounding joy,\nRe[D]peat, re[G]peat the [A]sounding [D]joy.",
+          "cleanLyrics": "Joy to the earth! The Savior reigns;\nLet men their songs employ;\nWhile fields and floods, rocks, hills, and plains\nRepeat the sounding joy,\nRepeat the sounding joy,\nRepeat, repeat the sounding joy."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]No more let sins and [A]sorrows [D]grow,\nNor [G]thorns in[A]fest the [D]ground;\nHe comes to make His [G]blessings [D]flow\nFar as the curse is found,\nFar [A]as the curse is found,\nFar [D]as, far [G]as the [A]curse is [D]found.",
+          "cleanLyrics": "No more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found,\nFar as the curse is found,\nFar as, far as the curse is found."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[D]He rules the world with [A]truth and [D]grace,\nAnd [G]makes the [A]nations [D]prove\nThe glories of His [G]righteous[D]ness,\nAnd wonders of His love,\nAnd [A]wonders of His love,\nAnd [D]wonders, [G]wonders [A]of His [D]love.",
+          "cleanLyrics": "He rules the world with truth and grace,\nAnd makes the nations prove\nThe glories of His righteousness,\nAnd wonders of His love,\nAnd wonders of His love,\nAnd wonders, wonders of His love."
+        }
+      ]
+    },
+    {
+      "id": "en_christmas_carols_o_come_all_ye_faithful",
+      "slug": "o-come-all-ye-faithful",
+      "number": 3,
+      "title": "O Come, All Ye Faithful",
+      "subtitle": "Adeste Fideles",
+      "authors": [
+        "John Francis Wade",
+        "Frederick Oakeley (trans.)"
+      ],
+      "composers": [
+        "John Francis Wade"
+      ],
+      "year": 1852,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Murray's Hymnal (1852)",
+      "musicalKey": "G",
+      "tempo": 96,
+      "timeSignature": "4/4",
+      "tags": [
+        "christmas",
+        "adoration",
+        "nativity",
+        "carol"
+      ],
+      "verseOrder": [
+        "V1",
+        "C",
+        "V2",
+        "C",
+        "V3",
+        "C"
+      ],
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "O [G]come, all ye [D]faithful, [G]joyful and tri[D]umphant,\nO [Em]come ye, O [A7]come ye to [D]Bethle[A7]hem;\n[G]Come and be[C]hold Him, [G]born the King of [D]angels;",
+          "cleanLyrics": "O come, all ye faithful, joyful and triumphant,\nO come ye, O come ye to Bethlehem;\nCome and behold Him, born the King of angels;"
+        },
+        {
+          "id": "c1",
+          "tag": "C",
+          "label": "Chorus",
+          "rawLyrics": "O [G]come, let us adore Him,\nO [G]come, let us a[D]dore Him,\nO [C]come, let us a[G]dore [D]Him,\n[G]Christ [D]the [G]Lord.",
+          "cleanLyrics": "O come, let us adore Him,\nO come, let us adore Him,\nO come, let us adore Him,\nChrist the Lord."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[G]Sing, choirs of [D]angels, [G]sing in exul[D]tation,\nO [Em]sing, all ye [A7]citizens of [D]heaven a[A7]bove!\n[G]Glory to [C]God, all [G]glory in the [D]highest;",
+          "cleanLyrics": "Sing, choirs of angels, sing in exultation,\nO sing, all ye citizens of heaven above!\nGlory to God, all glory in the highest;"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[G]Yea, Lord, we [D]greet Thee, [G]born this happy [D]morning,\n[Em]Jesus, to [A7]Thee be all [D]glory [A7]given;\n[G]Word of the [C]Father, [G]now in flesh ap[D]pearing;",
+          "cleanLyrics": "Yea, Lord, we greet Thee, born this happy morning,\nJesus, to Thee be all glory given;\nWord of the Father, now in flesh appearing;"
+        }
+      ]
+    },
+    {
+      "id": "en_christmas_carols_hark_the_herald_angels_sing",
+      "slug": "hark-the-herald-angels-sing",
+      "number": 4,
+      "title": "Hark! The Herald Angels Sing",
+      "subtitle": "Mendelssohn",
+      "authors": [
+        "Charles Wesley",
+        "George Whitefield"
+      ],
+      "composers": [
+        "Felix Mendelssohn",
+        "William H. Cummings (arr.)"
+      ],
+      "year": 1739,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Hymns and Sacred Poems (1739)",
+      "musicalKey": "G",
+      "tempo": 108,
+      "timeSignature": "4/4",
+      "tags": [
+        "christmas",
+        "angels",
+        "incarnation",
+        "carol"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[G]Hark! the herald [D]angels [G]sing,\n\"Glory [C]to the [G]newborn [D]King;\n[G]Peace on earth, and [Em]mercy [A7]mild,\n[D]God and [A7]sinners [D]reconciled!\"\n[G]Joyful, all ye [D]nations, rise,\n[G]Join the triumph [D]of the skies;\n[C]With the angelic [Am]host pro[E7]claim,\n[Am]\"Christ is [D]born in [G]Beth[D]le[G]hem!\"\n[C]Hark! the herald [Am]angels [E7]sing,\n[Am]\"Glory [D]to the [G]new[D]born [G]King!\"",
+          "cleanLyrics": "Hark! the herald angels sing,\n\"Glory to the newborn King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\"\nJoyful, all ye nations, rise,\nJoin the triumph of the skies;\nWith the angelic host proclaim,\n\"Christ is born in Bethlehem!\"\nHark! the herald angels sing,\n\"Glory to the newborn King!\""
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[G]Christ, by highest [D]heaven a[G]dored;\nChrist, the [C]ever[G]lasting [D]Lord!\n[G]Late in time be[Em]hold Him [A7]come,\n[D]Offspring [A7]of a [D]virgin's womb.\n[G]Veiled in flesh the [D]Godhead see;\n[G]Hail the incarnate [D]Deity,\n[C]Pleased as man with [Am]men to [E7]dwell,\n[Am]Jesus, [D]our Em[G]man[D]u[G]el!\n[C]Hark! the herald [Am]angels [E7]sing,\n[Am]\"Glory [D]to the [G]new[D]born [G]King!\"",
+          "cleanLyrics": "Christ, by highest heaven adored;\nChrist, the everlasting Lord!\nLate in time behold Him come,\nOffspring of a virgin's womb.\nVeiled in flesh the Godhead see;\nHail the incarnate Deity,\nPleased as man with men to dwell,\nJesus, our Emmanuel!\nHark! the herald angels sing,\n\"Glory to the newborn King!\""
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[G]Hail the heaven-born [D]Prince of [G]Peace!\nHail the [C]Sun of [G]Righteous[D]ness!\n[G]Light and life to [Em]all He [A7]brings,\n[D]Risen with [A7]healing [D]in His wings.\n[G]Mild He lays His [D]glory by,\n[G]Born that man no [D]more may die,\n[C]Born to raise the [Am]sons of [E7]earth,\n[Am]Born to [D]give them [G]se[D]cond [G]birth.\n[C]Hark! the herald [Am]angels [E7]sing,\n[Am]\"Glory [D]to the [G]new[D]born [G]King!\"",
+          "cleanLyrics": "Hail the heaven-born Prince of Peace!\nHail the Sun of Righteousness!\nLight and life to all He brings,\nRisen with healing in His wings.\nMild He lays His glory by,\nBorn that man no more may die,\nBorn to raise the sons of earth,\nBorn to give them second birth.\nHark! the herald angels sing,\n\"Glory to the newborn King!\""
+        }
+      ]
+    },
+    {
+      "id": "en_christmas_carols_o_little_town_of_bethlehem",
+      "slug": "o-little-town-of-bethlehem",
+      "number": 5,
+      "title": "O Little Town of Bethlehem",
+      "subtitle": "St. Louis",
+      "authors": [
+        "Phillips Brooks"
+      ],
+      "composers": [
+        "Lewis H. Redner"
+      ],
+      "year": 1868,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Church Porch (1874)",
+      "musicalKey": "F",
+      "tempo": 88,
+      "timeSignature": "4/4",
+      "tags": [
+        "christmas",
+        "bethlehem",
+        "peace",
+        "carol"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "O [F]little town of [Dm]Bethlehem,\nHow [Gm]still we [C]see thee [F]lie!\nAbove thy deep and [Dm]dreamless sleep\nThe [G7]silent stars go [C]by;\nYet [F]in thy dark streets [Dm]shineth\nThe [Gm]ever[A7]lasting [Dm]Light;\nThe [F]hopes and fears of [Bb]all the years\nAre [F]met in [C]thee to[F]night.",
+          "cleanLyrics": "O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "For [F]Christ is born of [Dm]Mary,\nAnd [Gm]gathered [C]all a[F]bove,\nWhile mortals sleep, the [Dm]angels keep\nTheir [G7]watch of wondering [C]love.\nO [F]morning stars, to[Dm]gether\nPro[Gm]claim the [A7]holy [Dm]birth!\nAnd [F]praises sing to [Bb]God the King,\nAnd [F]peace to [C]men on [F]earth.",
+          "cleanLyrics": "For Christ is born of Mary,\nAnd gathered all above,\nWhile mortals sleep, the angels keep\nTheir watch of wondering love.\nO morning stars, together\nProclaim the holy birth!\nAnd praises sing to God the King,\nAnd peace to men on earth."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "How [F]silently, how [Dm]silently,\nThe [Gm]wondrous [C]gift is [F]given!\nSo God imparts to [Dm]human hearts\nThe [G7]blessings of His [C]heaven.\nNo [F]ear may hear His [Dm]coming,\nBut [Gm]in this [A7]world of [Dm]sin,\nWhere [F]meek souls will re[Bb]ceive Him still,\nThe [F]dear Christ [C]enters [F]in.",
+          "cleanLyrics": "How silently, how silently,\nThe wondrous gift is given!\nSo God imparts to human hearts\nThe blessings of His heaven.\nNo ear may hear His coming,\nBut in this world of sin,\nWhere meek souls will receive Him still,\nThe dear Christ enters in."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "O [F]holy Child of [Dm]Bethlehem,\nDe[Gm]scend to [C]us, we [F]pray;\nCast out our sin and [Dm]enter in,\nBe [G7]born in us to[C]day.\nWe [F]hear the Christmas [Dm]angels\nThe [Gm]great glad [A7]tidings [Dm]tell;\nO [F]come to us, a[Bb]bide with us,\nOur [F]Lord Em[C]manu[F]el!",
+          "cleanLyrics": "O holy Child of Bethlehem,\nDescend to us, we pray;\nCast out our sin and enter in,\nBe born in us today.\nWe hear the Christmas angels\nThe great glad tidings tell;\nO come to us, abide with us,\nOur Lord Emmanuel!"
+        }
+      ]
+    },
+    {
+      "id": "en_christmas_carols_angels_we_have_heard_on_high",
+      "slug": "angels-we-have-heard-on-high",
+      "number": 6,
+      "title": "Angels We Have Heard on High",
+      "subtitle": "Gloria",
+      "authors": [
+        "Traditional French",
+        "James Chadwick (trans.)"
+      ],
+      "composers": [
+        "Traditional French Melody"
+      ],
+      "year": 1862,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Crown of Jesus Music (1862)",
+      "musicalKey": "F",
+      "tempo": 104,
+      "timeSignature": "4/4",
+      "tags": [
+        "christmas",
+        "angels",
+        "gloria",
+        "carol"
+      ],
+      "verseOrder": [
+        "V1",
+        "C",
+        "V2",
+        "C",
+        "V3",
+        "C"
+      ],
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[F]Angels we have [C]heard on [F]high,\nSweetly singing [C]o'er the [F]plains,\nAnd the mountains [C]in re[F]ply\nEchoing their [C]joyous [F]strains.",
+          "cleanLyrics": "Angels we have heard on high,\nSweetly singing o'er the plains,\nAnd the mountains in reply\nEchoing their joyous strains."
+        },
+        {
+          "id": "c1",
+          "tag": "C",
+          "label": "Chorus",
+          "rawLyrics": "[F]Glo[D7]ri[Gm]a [C]in ex[F]celsis [C]Deo!\n[F]Glo[D7]ri[Gm]a [C]in ex[F]cel[C]sis [F]Deo!",
+          "cleanLyrics": "Gloria in excelsis Deo!\nGloria in excelsis Deo!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[F]Shepherds, why this [C]jubi[F]lee?\nWhy your joyous [C]strains pro[F]long?\nWhat the gladsome [C]tidings [F]be\nWhich inspire your [C]heavenly [F]song?",
+          "cleanLyrics": "Shepherds, why this jubilee?\nWhy your joyous strains prolong?\nWhat the gladsome tidings be\nWhich inspire your heavenly song?"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[F]Come to Bethle[C]hem and [F]see\nHim whose birth the [C]angels [F]sing;\nCome, adore on [C]bended [F]knee\nChrist the Lord, the [C]newborn [F]King.",
+          "cleanLyrics": "Come to Bethlehem and see\nHim whose birth the angels sing;\nCome, adore on bended knee\nChrist the Lord, the newborn King."
+        }
+      ]
+    }
+  ]
+}

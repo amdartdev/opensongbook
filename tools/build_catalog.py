@@ -210,6 +210,19 @@ def _render_index_html(manifest: dict[str, Any]) -> str:
 """
 
 
+def _prefix_manifest_urls(manifest: dict[str, Any], prefix: str) -> dict[str, Any]:
+    """Return a copy of manifest with all relative artifact URLs prefixed (e.g. 'dist/')."""
+    clean_prefix = prefix.strip("/") + "/"
+    cloned = json.loads(json.dumps(manifest))
+    if "globalArtifacts" in cloned:
+        for ref in cloned["globalArtifacts"].values():
+            ref["url"] = clean_prefix + ref["url"]
+    for col in cloned.get("collections", []):
+        for ref in col.get("formats", {}).values():
+            ref["url"] = clean_prefix + ref["url"]
+    return cloned
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build Open Hymnal Database distribution catalog.")
     parser.add_argument(
@@ -230,6 +243,12 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="ISO-8601 UTC timestamp for deterministic builds (e.g., 2026-12-09T00:00:00Z)",
     )
+    parser.add_argument(
+        "--root-manifest",
+        type=Path,
+        default=None,
+        help="Optional path to also write a root manifest.json with dist-prefixed URLs",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -237,6 +256,12 @@ def main(argv: list[str] | None = None) -> int:
     except RuntimeError as exc:
         print(str(exc), file=sys.stderr)
         return 1
+
+    if args.root_manifest is not None:
+        rel_prefix = args.dist.as_posix()
+        root_manifest = _prefix_manifest_urls(manifest, rel_prefix)
+        root_bytes = (json.dumps(root_manifest, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+        args.root_manifest.write_bytes(root_bytes)
 
     total_songs = sum(c["songCount"] for c in manifest["collections"])
     print(

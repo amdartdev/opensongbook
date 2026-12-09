@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Hymnal Database</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    body { max-width: 960px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    h1 { margin-bottom: 0.25rem; }
+    .meta { opacity: 0.75; margin-top: 0; }
+    .cards { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0; }
+    .btn { display: inline-block; padding: 0.55rem 0.9rem; border: 1px solid currentColor; border-radius: 6px; text-decoration: none; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: left; padding: 0.65rem 0.5rem; border-bottom: 1px solid rgba(128,128,128,0.3); vertical-align: top; }
+    code { font-size: 0.85em; opacity: 0.8; }
+    footer { margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75; }
+  </style>
+</head>
+<body>
+  <h1>Open Hymnal Database</h1>
+  <p class="meta">Open-source, app-agnostic Public Domain &amp; open-licensed Christian songs &amp; hymns &middot; 3 collections &middot; 22 songs &middot; Updated 2026-12-09T05:45:41Z</p>
+
+  <div class="cards">
+    <a class="btn" href="manifest.json">manifest.json</a>
+    <a class="btn" href="sqlite/all-songs.sqlite">all-songs.sqlite (192,512 bytes)</a>
+    <a class="btn" href="https://github.com/amdartdev/opensongbook">GitHub Repository</a>
+  </div>
+
+  <h2>Collections</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Collection</th>
+        <th>Lang</th>
+        <th>Songs</th>
+        <th>License</th>
+        <th>Version</th>
+        <th>Downloads</th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><strong>Traditional Christmas Carols</strong><br><code>en_christmas_carols</code></td>
+          <td>en</td>
+          <td>6</td>
+          <td>Public Domain</td>
+          <td>v1.0.0</td>
+          <td><a href="collections/en/en_christmas_carols.json">JSON</a> &middot; <a href="collections/en/en_christmas_carols.zip">ZIP</a> &middot; <a href="openlyrics/en/en_christmas_carols.zip">OpenLyrics 0.9</a> &middot; <a href="chordpro/en/en_christmas_carols.zip">ChordPro</a> &middot; <a href="sqlite/en_christmas_carols.sqlite">SQLite</a></td>
+        </tr>
+        <tr>
+          <td><strong>Classic Public Domain Hymns</strong><br><code>en_classic_hymns</code></td>
+          <td>en</td>
+          <td>12</td>
+          <td>Public Domain</td>
+          <td>v1.0.0</td>
+          <td><a href="collections/en/en_classic_hymns.json">JSON</a> &middot; <a href="collections/en/en_classic_hymns.zip">ZIP</a> &middot; <a href="openlyrics/en/en_classic_hymns.zip">OpenLyrics 0.9</a> &middot; <a href="chordpro/en/en_classic_hymns.zip">ChordPro</a> &middot; <a href="sqlite/en_classic_hymns.sqlite">SQLite</a></td>
+        </tr>
+        <tr>
+          <td><strong>Metrical Psalms &amp; Classic Praise</strong><br><code>en_metrical_psalms</code></td>
+          <td>en</td>
+          <td>4</td>
+          <td>Public Domain</td>
+          <td>v1.0.0</td>
+          <td><a href="collections/en/en_metrical_psalms.json">JSON</a> &middot; <a href="collections/en/en_metrical_psalms.zip">ZIP</a> &middot; <a href="openlyrics/en/en_metrical_psalms.zip">OpenLyrics 0.9</a> &middot; <a href="chordpro/en/en_metrical_psalms.zip">ChordPro</a> &middot; <a href="sqlite/en_metrical_psalms.sqlite">SQLite</a></td>
+        </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Format: <code>open-hymnal.catalog.v1</code> &middot; All download URLs in <code>manifest.json</code> are relative and verified with SHA-256 checksums.
+  </footer>
+</body>
+</html>

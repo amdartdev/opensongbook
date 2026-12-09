@@ -1,0 +1,134 @@
+{
+  "format": "open-hymnal.catalog.v1",
+  "catalogName": "Open Hymnal Database",
+  "updatedAt": "2026-12-09T05:45:41Z",
+  "globalArtifacts": {
+    "allSongsSqlite": {
+      "url": "sqlite/all-songs.sqlite",
+      "sizeBytes": 192512,
+      "sha256": "8d84c7d8b640a511d2f898dae698660e971e569bb0ad77e28edbdbb2fa33954d"
+    }
+  },
+  "collections": [
+    {
+      "id": "en_christmas_carols",
+      "title": "Traditional Christmas Carols",
+      "abbreviation": "TCC",
+      "language": "en",
+      "description": "Classic public-domain Christmas carols celebrating the Incarnation with verified historical lyrics and optional chords.",
+      "songCount": 6,
+      "license": "Public Domain",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-09T05:45:41Z",
+      "sizeBytes": 17727,
+      "sha256": "0f07bbf2bb35cf90cc02f5dccf2e163e1f088d8f6a7bd4b307e854c51206b9ef",
+      "formats": {
+        "json": {
+          "url": "collections/en/en_christmas_carols.json",
+          "sizeBytes": 17727,
+          "sha256": "0f07bbf2bb35cf90cc02f5dccf2e163e1f088d8f6a7bd4b307e854c51206b9ef"
+        },
+        "zip": {
+          "url": "collections/en/en_christmas_carols.zip",
+          "sizeBytes": 4630,
+          "sha256": "1067438449f2b15175177bed5101e0ae2830bf236acddef86aef611ca0107bde"
+        },
+        "openlyrics": {
+          "url": "openlyrics/en/en_christmas_carols.zip",
+          "sizeBytes": 6079,
+          "sha256": "6953ceb8696dff394c1b836da5371589c5d92e7d83800cfe05d70fba413de2a9"
+        },
+        "chordpro": {
+          "url": "chordpro/en/en_christmas_carols.zip",
+          "sizeBytes": 4949,
+          "sha256": "bd917fa9d0f8bd15510726ee93507df6e2f8e6fe6142f17268b50f8dda28b9b0"
+        },
+        "sqlite": {
+          "url": "sqlite/en_christmas_carols.sqlite",
+          "sizeBytes": 98304,
+          "sha256": "fed629a7824b8edfabcffae6cc0c6c626cac51bde4ca2858796921454fb10f37"
+        }
+      }
+    },
+    {
+      "id": "en_classic_hymns",
+      "title": "Classic Public Domain Hymns",
+      "abbreviation": "CPDH",
+      "language": "en",
+      "description": "Timeless congregational hymns in the public domain with verified historical lyrics and optional inline chords.",
+      "songCount": 12,
+      "license": "Public Domain",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-09T05:45:41Z",
+      "sizeBytes": 37942,
+      "sha256": "c7e27de07ff2e3293c16005cbcf64ac00d99e9c7bb479624f6644c6cef63322f",
+      "formats": {
+        "json": {
+          "url": "collections/en/en_classic_hymns.json",
+          "sizeBytes": 37942,
+          "sha256": "c7e27de07ff2e3293c16005cbcf64ac00d99e9c7bb479624f6644c6cef63322f"
+        },
+        "zip": {
+          "url": "collections/en/en_classic_hymns.zip",
+          "sizeBytes": 9619,
+          "sha256": "c23f0a1dbe754db72ae394ed91ca6b30395c6c7ab949fa8681c8dcc0fa343778"
+        },
+        "openlyrics": {
+          "url": "openlyrics/en/en_classic_hymns.zip",
+          "sizeBytes": 12613,
+          "sha256": "e5946cb6cdfa28b7662b94a873e3347db94691a50d8f84e78645e669567e8408"
+        },
+        "chordpro": {
+          "url": "chordpro/en/en_classic_hymns.zip",
+          "sizeBytes": 10546,
+          "sha256": "cbd03e83a590a5cf4a39bae019f8d4d04e85e131c5d397d2f0c5e11a16dd10bf"
+        },
+        "sqlite": {
+          "url": "sqlite/en_classic_hymns.sqlite",
+          "sizeBytes": 131072,
+          "sha256": "3e6a7cfbf61622c6f6c4a1f2f02e77901f1d937182f7390613f569064353bfc2"
+        }
+      }
+    },
+    {
+      "id": "en_metrical_psalms",
+      "title": "Metrical Psalms & Classic Praise",
+      "abbreviation": "MPCP",
+      "language": "en",
+      "description": "Historic public-domain metrical psalms and classic hymns of praise rooted in Scripture.",
+      "songCount": 4,
+      "license": "Public Domain",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-09T05:45:41Z",
+      "sizeBytes": 11923,
+      "sha256": "c93ae322144590bdb6d03177d0412f0034822a8ad292bcb783e59c2f9215d6f2",
+      "formats": {
+        "json": {
+          "url": "collections/en/en_metrical_psalms.json",
+          "sizeBytes": 11923,
+          "sha256": "c93ae322144590bdb6d03177d0412f0034822a8ad292bcb783e59c2f9215d6f2"
+        },
+        "zip": {
+          "url": "collections/en/en_metrical_psalms.zip",
+          "sizeBytes": 3506,
+          "sha256": "6b1cb52ce3bfd6357e8db57e34786dbfe56646645f7a95bbb0cbc2df7747580e"
+        },
+        "openlyrics": {
+          "url": "openlyrics/en/en_metrical_psalms.zip",
+          "sizeBytes": 4145,
+          "sha256": "4f5d1e5ae90d40b69f4b84a4d83cd924bed35a1d12a61e73c95c7457d3075da2"
+        },
+        "chordpro": {
+          "url": "chordpro/en/en_metrical_psalms.zip",
+          "sizeBytes": 3326,
+          "sha256": "565126f679ca2a9572c0a6b0be8b0dc8db6945baf8f6bc41335e5f1b26def836"
+        },
+        "sqlite": {
+          "url": "sqlite/en_metrical_psalms.sqlite",
+          "sizeBytes": 69632,
+          "sha256": "46cc82c4c4623c3c46ee4f1f6ed605e8cddc8057cc9c7cf4f90ec58dfedb2fdc"
+        }
+      }
+    }
+  ]
+}

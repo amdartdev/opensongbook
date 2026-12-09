@@ -1,0 +1,742 @@
+{
+  "format": "open-hymnal.collection.v1",
+  "id": "en_classic_hymns",
+  "title": "Classic Public Domain Hymns",
+  "abbreviation": "CPDH",
+  "language": "en",
+  "description": "Timeless congregational hymns in the public domain with verified historical lyrics and optional inline chords.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-09T05:45:41Z",
+  "maintainers": [
+    "Community Contributors"
+  ],
+  "songCount": 12,
+  "songs": [
+    {
+      "id": "en_classic_hymns_amazing_grace",
+      "slug": "amazing-grace",
+      "number": 1,
+      "title": "Amazing Grace",
+      "subtitle": "New Britain",
+      "authors": [
+        "John Newton"
+      ],
+      "composers": [
+        "William Walker (arr.)"
+      ],
+      "year": 1779,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Olney Hymns (1779)",
+      "musicalKey": "G",
+      "tempo": 72,
+      "timeSignature": "3/4",
+      "tags": [
+        "grace",
+        "salvation",
+        "classic",
+        "testimony"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[G]Amazing [G7]grace, how [C]sweet the [G]sound,\nThat saved a wretch like [D]me!\nI [G]once was [G7]lost, but [C]now am [G]found,\nWas [Em]blind, but [D]now I [G]see.",
+          "cleanLyrics": "Amazing grace, how sweet the sound,\nThat saved a wretch like me!\nI once was lost, but now am found,\nWas blind, but now I see."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[G]'Twas grace that [G7]taught my [C]heart to [G]fear,\nAnd grace my fears re[D]lieved;\nHow [G]precious [G7]did that [C]grace ap[G]pear\nThe [Em]hour I [D]first be[G]lieved!",
+          "cleanLyrics": "'Twas grace that taught my heart to fear,\nAnd grace my fears relieved;\nHow precious did that grace appear\nThe hour I first believed!"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[G]Through many [G7]dangers, [C]toils, and [G]snares,\nI have already [D]come;\n'Tis [G]grace hath [G7]brought me [C]safe thus [G]far,\nAnd [Em]grace will [D]lead me [G]home.",
+          "cleanLyrics": "Through many dangers, toils, and snares,\nI have already come;\n'Tis grace hath brought me safe thus far,\nAnd grace will lead me home."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[G]The Lord has [G7]promised [C]good to [G]me,\nHis Word my hope se[D]cures;\nHe [G]will my [G7]shield and [C]portion [G]be\nAs [Em]long as [D]life en[G]dures.",
+          "cleanLyrics": "The Lord has promised good to me,\nHis Word my hope secures;\nHe will my shield and portion be\nAs long as life endures."
+        },
+        {
+          "id": "v5",
+          "tag": "V5",
+          "label": "Verse 5",
+          "rawLyrics": "[G]When we've been [G7]there ten [C]thousand [G]years,\nBright shining as the [D]sun,\nWe've [G]no less [G7]days to [C]sing God's [G]praise\nThan [Em]when we'd [D]first be[G]gun.",
+          "cleanLyrics": "When we've been there ten thousand years,\nBright shining as the sun,\nWe've no less days to sing God's praise\nThan when we'd first begun."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_be_thou_my_vision",
+      "slug": "be-thou-my-vision",
+      "number": 2,
+      "title": "Be Thou My Vision",
+      "subtitle": "Slane",
+      "authors": [
+        "Traditional Irish",
+        "Mary E. Byrne (trans.)",
+        "Eleanor H. Hull (vers.)"
+      ],
+      "composers": [
+        "Traditional Irish Melody"
+      ],
+      "year": 1912,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Poem Book of the Gael (1912)",
+      "musicalKey": "D",
+      "tempo": 84,
+      "timeSignature": "3/4",
+      "tags": [
+        "devotion",
+        "guidance",
+        "classic",
+        "prayer"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Be Thou my [Bm]Vision, O [G]Lord of my [D]heart;\n[A]Naught be all [Bm]else to me, [G]save that Thou [A]art;\n[Bm]Thou my best [D]Thought, by [G]day or by [Bm]night,\n[D]Waking or [Bm]sleeping, Thy [G]presence my [D]light.",
+          "cleanLyrics": "Be Thou my Vision, O Lord of my heart;\nNaught be all else to me, save that Thou art;\nThou my best Thought, by day or by night,\nWaking or sleeping, Thy presence my light."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Be Thou my [Bm]Wisdom, and [G]Thou my true [D]Word;\n[A]I ever [Bm]with Thee and [G]Thou with me, [A]Lord;\n[Bm]Thou my great [D]Father, I [G]Thy true [Bm]son;\n[D]Thou in me [Bm]dwelling, and [G]I with Thee [D]one.",
+          "cleanLyrics": "Be Thou my Wisdom, and Thou my true Word;\nI ever with Thee and Thou with me, Lord;\nThou my great Father, I Thy true son;\nThou in me dwelling, and I with Thee one."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]Riches I [Bm]heed not, nor [G]man's empty [D]praise,\n[A]Thou mine In[Bm]heritance, [G]now and al[A]ways:\n[Bm]Thou and Thou [D]only, [G]first in my [Bm]heart,\n[D]High King of [Bm]Heaven, my [G]Treasure Thou [D]art.",
+          "cleanLyrics": "Riches I heed not, nor man's empty praise,\nThou mine Inheritance, now and always:\nThou and Thou only, first in my heart,\nHigh King of Heaven, my Treasure Thou art."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[D]High King of [Bm]Heaven, my [G]victory [D]won,\n[A]May I reach [Bm]Heaven's joys, [G]O bright Heaven's [A]Sun!\n[Bm]Heart of my [D]own heart, what[G]ever be[Bm]fall,\n[D]Still be my [Bm]Vision, O [G]Ruler of [D]all.",
+          "cleanLyrics": "High King of Heaven, my victory won,\nMay I reach Heaven's joys, O bright Heaven's Sun!\nHeart of my own heart, whatever befall,\nStill be my Vision, O Ruler of all."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_it_is_well_with_my_soul",
+      "slug": "it-is-well-with-my-soul",
+      "number": 3,
+      "title": "It Is Well with My Soul",
+      "subtitle": "Ville du Havre",
+      "authors": [
+        "Horatio G. Spafford"
+      ],
+      "composers": [
+        "Philip P. Bliss"
+      ],
+      "year": 1876,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Gospel Hymns No. 2 (1876)",
+      "musicalKey": "C",
+      "tempo": 80,
+      "timeSignature": "4/4",
+      "tags": [
+        "peace",
+        "trust",
+        "comfort",
+        "classic"
+      ],
+      "verseOrder": [
+        "V1",
+        "C",
+        "V2",
+        "C",
+        "V3",
+        "C",
+        "V4",
+        "C"
+      ],
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "When [C]peace, like a [G]river, at[Am]tendeth my [G]way,\nWhen [F]sorrows like [D7]sea billows [G]roll;\nWhat[C]ever my [F]lot, Thou hast [D7]taught me to [G]say,\nIt is [C]well, it is [F]well [G]with my [C]soul.",
+          "cleanLyrics": "When peace, like a river, attendeth my way,\nWhen sorrows like sea billows roll;\nWhatever my lot, Thou hast taught me to say,\nIt is well, it is well with my soul."
+        },
+        {
+          "id": "c1",
+          "tag": "C",
+          "label": "Chorus",
+          "rawLyrics": "It is [C]well [G]with my [C]soul,\nIt is [F]well, it is [G]well with my [C]soul.",
+          "cleanLyrics": "It is well with my soul,\nIt is well, it is well with my soul."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "Though [C]Satan should [G]buffet, though [Am]trials should [G]come,\nLet [F]this blest as[D7]surance con[G]trol,\nThat [C]Christ hath re[F]garded my [D7]helpless es[G]tate,\nAnd hath [C]shed His own [F]blood [G]for my [C]soul.",
+          "cleanLyrics": "Though Satan should buffet, though trials should come,\nLet this blest assurance control,\nThat Christ hath regarded my helpless estate,\nAnd hath shed His own blood for my soul."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "My [C]sin, O the [G]bliss of this [Am]glorious [G]thought!\nMy [F]sin, not in [D7]part but the [G]whole,\nIs [C]nailed to the [F]cross, and I [D7]bear it no [G]more,\nPraise the [C]Lord, praise the [F]Lord, [G]O my [C]soul!",
+          "cleanLyrics": "My sin, O the bliss of this glorious thought!\nMy sin, not in part but the whole,\nIs nailed to the cross, and I bear it no more,\nPraise the Lord, praise the Lord, O my soul!"
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "And [C]Lord, haste the [G]day when the [Am]faith shall be [G]sight,\nThe [F]clouds be rolled [D7]back as a [G]scroll;\nThe [C]trump shall re[F]sound, and the [D7]Lord shall de[G]scend,\nEven [C]so, it is [F]well [G]with my [C]soul.",
+          "cleanLyrics": "And Lord, haste the day when the faith shall be sight,\nThe clouds be rolled back as a scroll;\nThe trump shall resound, and the Lord shall descend,\nEven so, it is well with my soul."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_holy_holy_holy",
+      "slug": "holy-holy-holy",
+      "number": 4,
+      "title": "Holy, Holy, Holy",
+      "subtitle": "Nicaea",
+      "authors": [
+        "Reginald Heber"
+      ],
+      "composers": [
+        "John B. Dykes"
+      ],
+      "year": 1827,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Hymns Written and Adapted to the Weekly Church Service of the Year (1827)",
+      "musicalKey": "D",
+      "tempo": 92,
+      "timeSignature": "4/4",
+      "tags": [
+        "trinity",
+        "adoration",
+        "holiness",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Holy, [Bm]holy, [A]holy! [D]Lord God Al[G]migh[D]ty!\n[A]Early in the [Bm]morning our [A]song shall [E7]rise to [A]Thee;\n[D]Holy, [Bm]holy, [A]holy! [D]Merciful and [G]migh[D]ty!\n[Bm]God in three [D]Persons, [G]blessed [A]Trini[D]ty!",
+          "cleanLyrics": "Holy, holy, holy! Lord God Almighty!\nEarly in the morning our song shall rise to Thee;\nHoly, holy, holy! Merciful and mighty!\nGod in three Persons, blessed Trinity!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Holy, [Bm]holy, [A]holy! [D]All the saints a[G]dore [D]Thee,\n[A]Casting down their [Bm]golden crowns a[A]round the [E7]glassy [A]sea;\n[D]Cherubim and [Bm]seraphim [A]falling down be[D]fore [G]Thee,\n[Bm]Which wert, and [D]art, and [G]ever[A]more shalt [D]be.",
+          "cleanLyrics": "Holy, holy, holy! All the saints adore Thee,\nCasting down their golden crowns around the glassy sea;\nCherubim and seraphim falling down before Thee,\nWhich wert, and art, and evermore shalt be."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]Holy, [Bm]holy, [A]holy! [D]Though the darkness [G]hide [D]Thee,\n[A]Though the eye of [Bm]sinful man Thy [A]glory [E7]may not [A]see;\n[D]Only Thou art [Bm]holy; [A]there is none be[D]side [G]Thee,\n[Bm]Perfect in [D]power, in [G]love, and [A]puri[D]ty.",
+          "cleanLyrics": "Holy, holy, holy! Though the darkness hide Thee,\nThough the eye of sinful man Thy glory may not see;\nOnly Thou art holy; there is none beside Thee,\nPerfect in power, in love, and purity."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[D]Holy, [Bm]holy, [A]holy! [D]Lord God Al[G]migh[D]ty!\n[A]All Thy works shall [Bm]praise Thy Name, in [A]earth, and [E7]sky, and [A]sea;\n[D]Holy, [Bm]holy, [A]holy! [D]Merciful and [G]migh[D]ty!\n[Bm]God in three [D]Persons, [G]blessed [A]Trini[D]ty!",
+          "cleanLyrics": "Holy, holy, holy! Lord God Almighty!\nAll Thy works shall praise Thy Name, in earth, and sky, and sea;\nHoly, holy, holy! Merciful and mighty!\nGod in three Persons, blessed Trinity!"
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_come_thou_fount_of_every_blessing",
+      "slug": "come-thou-fount-of-every-blessing",
+      "number": 5,
+      "title": "Come, Thou Fount of Every Blessing",
+      "subtitle": "Nettleton",
+      "authors": [
+        "Robert Robinson"
+      ],
+      "composers": [
+        "John Wyeth (arr.)"
+      ],
+      "year": 1758,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "A Collection of Hymns Used by the Church of Christ in Angel Alley, Bishopsgate (1759)",
+      "musicalKey": "D",
+      "tempo": 88,
+      "timeSignature": "3/4",
+      "tags": [
+        "grace",
+        "praise",
+        "devotion",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Come, Thou [A]Fount of every [D]blessing,\nTune my [A]heart to sing Thy [D]grace;\nStreams of [A]mercy, never [D]ceasing,\nCall for [A]songs of loudest [D]praise.\nTeach me [G]some me[A]lodious [Bm]sonnet,\nSung by [G]flaming [A]tongues a[D]bove;\nPraise the [A]mount! I'm fixed u[D]pon it,\nMount of [A]Thy redeeming [D]love.",
+          "cleanLyrics": "Come, Thou Fount of every blessing,\nTune my heart to sing Thy grace;\nStreams of mercy, never ceasing,\nCall for songs of loudest praise.\nTeach me some melodious sonnet,\nSung by flaming tongues above;\nPraise the mount! I'm fixed upon it,\nMount of Thy redeeming love."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Here I [A]raise mine Eben[D]ezer;\nHither [A]by Thy help I'm [D]come;\nAnd I [A]hope, by Thy good [D]pleasure,\nSafely [A]to arrive at [D]home.\nJesus [G]sought me [A]when a [Bm]stranger,\nWandering [G]from the [A]fold of [D]God;\nHe, to [A]rescue me from [D]danger,\nInter[A]posed His precious [D]blood.",
+          "cleanLyrics": "Here I raise mine Ebenezer;\nHither by Thy help I'm come;\nAnd I hope, by Thy good pleasure,\nSafely to arrive at home.\nJesus sought me when a stranger,\nWandering from the fold of God;\nHe, to rescue me from danger,\nInterposed His precious blood."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]O to [A]grace how great a [D]debtor\nDaily [A]I'm constrained to [D]be!\nLet Thy [A]goodness, like a [D]fetter,\nBind my [A]wandering heart to [D]Thee.\nProne to [G]wander, [A]Lord, I [Bm]feel it,\nProne to [G]leave the [A]God I [D]love;\nHere's my [A]heart, O take and [D]seal it,\nSeal it [A]for Thy courts a[D]bove.",
+          "cleanLyrics": "O to grace how great a debtor\nDaily I'm constrained to be!\nLet Thy goodness, like a fetter,\nBind my wandering heart to Thee.\nProne to wander, Lord, I feel it,\nProne to leave the God I love;\nHere's my heart, O take and seal it,\nSeal it for Thy courts above."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_blessed_assurance",
+      "slug": "blessed-assurance",
+      "number": 6,
+      "title": "Blessed Assurance",
+      "subtitle": "Assurance",
+      "authors": [
+        "Fanny J. Crosby"
+      ],
+      "composers": [
+        "Phoebe P. Knapp"
+      ],
+      "year": 1873,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Guide to Holiness (1873)",
+      "musicalKey": "D",
+      "tempo": 96,
+      "timeSignature": "9/8",
+      "tags": [
+        "assurance",
+        "testimony",
+        "joy",
+        "classic"
+      ],
+      "verseOrder": [
+        "V1",
+        "C",
+        "V2",
+        "C",
+        "V3",
+        "C"
+      ],
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Blessed as[G]surance, Jesus is [D]mine!\nO what a [Bm]foretaste of [E7]glory di[A]vine!\n[D]Heir of sal[G]vation, purchase of [D]God,\nBorn of His [G]Spirit, [A]washed in His [D]blood.",
+          "cleanLyrics": "Blessed assurance, Jesus is mine!\nO what a foretaste of glory divine!\nHeir of salvation, purchase of God,\nBorn of His Spirit, washed in His blood."
+        },
+        {
+          "id": "c1",
+          "tag": "C",
+          "label": "Chorus",
+          "rawLyrics": "This is my [D]story, [G]this is my [D]song,\nPraising my [G]Savior [Bm]all the day [A]long;\nThis is my [D]story, [G]this is my [D]song,\nPraising my [G]Savior [A]all the day [D]long.",
+          "cleanLyrics": "This is my story, this is my song,\nPraising my Savior all the day long;\nThis is my story, this is my song,\nPraising my Savior all the day long."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Perfect sub[G]mission, perfect de[D]light,\nVisions of [Bm]rapture now [E7]burst on my [A]sight;\n[D]Angels de[G]scending bring from a[D]bove\nEchoes of [G]mercy, [A]whispers of [D]love.",
+          "cleanLyrics": "Perfect submission, perfect delight,\nVisions of rapture now burst on my sight;\nAngels descending bring from above\nEchoes of mercy, whispers of love."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]Perfect sub[G]mission, all is at [D]rest,\nI in my [Bm]Savior am [E7]happy and [A]blest,\n[D]Watching and [G]waiting, looking a[D]bove,\nFilled with His [G]goodness, [A]lost in His [D]love.",
+          "cleanLyrics": "Perfect submission, all is at rest,\nI in my Savior am happy and blest,\nWatching and waiting, looking above,\nFilled with His goodness, lost in His love."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_a_mighty_fortress_is_our_god",
+      "slug": "a-mighty-fortress-is-our-god",
+      "number": 7,
+      "title": "A Mighty Fortress Is Our God",
+      "subtitle": "Ein' feste Burg",
+      "authors": [
+        "Martin Luther",
+        "Frederick H. Hedge (trans.)"
+      ],
+      "composers": [
+        "Martin Luther"
+      ],
+      "year": 1853,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Hymns for the Church of Christ (1853)",
+      "musicalKey": "C",
+      "tempo": 96,
+      "timeSignature": "4/4",
+      "tags": [
+        "reformation",
+        "trust",
+        "refuge",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "A [C]mighty [G]fortress [Am]is our [Em]God,\nA [F]bulwark [C]never [G]fail[C]ing;\nOur [C]helper [G]He a[Am]mid the [Em]flood\nOf [F]mortal [C]ills pre[G]vail[C]ing.\nFor [G]still our [Am]ancient [G]foe\nDoth [C]seek to [G]work us [Am]woe;\nHis [C]craft and [G]power are [Am]great,\nAnd [F]armed with [C]cruel [G]hate,\nOn [C]earth is [F]not his [G]e[C]qual.",
+          "cleanLyrics": "A mighty fortress is our God,\nA bulwark never failing;\nOur helper He amid the flood\nOf mortal ills prevailing.\nFor still our ancient foe\nDoth seek to work us woe;\nHis craft and power are great,\nAnd armed with cruel hate,\nOn earth is not his equal."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "Did [C]we in [G]our own [Am]strength con[Em]fide,\nOur [F]striving [C]would be [G]los[C]ing;\nWere [C]not the [G]right Man [Am]on our [Em]side,\nThe [F]Man of [C]God's own [G]choos[C]ing.\nDost [G]ask who [Am]that may [G]be?\nChrist [C]Jesus, [G]it is [Am]He;\nLord [C]Sabaoth [G]is His [Am]name,\nFrom [F]age to [C]age the [G]same,\nAnd [C]He must [F]win the [G]bat[C]tle.",
+          "cleanLyrics": "Did we in our own strength confide,\nOur striving would be losing;\nWere not the right Man on our side,\nThe Man of God's own choosing.\nDost ask who that may be?\nChrist Jesus, it is He;\nLord Sabaoth is His name,\nFrom age to age the same,\nAnd He must win the battle."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "And [C]though this [G]world, with [Am]devils [Em]filled,\nShould [F]threaten [C]to un[G]do [C]us,\nWe [C]will not [G]fear, for [Am]God hath [Em]willed\nHis [F]truth to [C]triumph [G]through [C]us.\nThe [G]Prince of [Am]Darkness [G]grim,\nWe [C]tremble [G]not for [Am]him;\nHis [C]rage we [G]can en[Am]dure,\nFor [F]lo, his [C]doom is [G]sure,\nOne [C]little [F]word shall [G]fell [C]him.",
+          "cleanLyrics": "And though this world, with devils filled,\nShould threaten to undo us,\nWe will not fear, for God hath willed\nHis truth to triumph through us.\nThe Prince of Darkness grim,\nWe tremble not for him;\nHis rage we can endure,\nFor lo, his doom is sure,\nOne little word shall fell him."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "That [C]word a[G]bove all [Am]earthly [Em]powers,\nNo [F]thanks to [C]them, a[G]bid[C]eth;\nThe [C]Spirit [G]and the [Am]gifts are [Em]ours\nThrough [F]Him who [C]with us [G]sid[C]eth.\nLet [G]goods and [Am]kindred [G]go,\nThis [C]mortal [G]life al[Am]so;\nThe [C]body [G]they may [Am]kill:\nGod's [F]truth a[C]bideth [G]still,\nHis [C]kingdom [F]is for[G]ev[C]er.",
+          "cleanLyrics": "That word above all earthly powers,\nNo thanks to them, abideth;\nThe Spirit and the gifts are ours\nThrough Him who with us sideth.\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill:\nGod's truth abideth still,\nHis kingdom is forever."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_all_hail_the_power_of_jesus_name",
+      "slug": "all-hail-the-power-of-jesus-name",
+      "number": 8,
+      "title": "All Hail the Power of Jesus' Name",
+      "subtitle": "Coronation",
+      "authors": [
+        "Edward Perronet",
+        "John Rippon"
+      ],
+      "composers": [
+        "Oliver Holden"
+      ],
+      "year": 1779,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Gospel Magazine (1779)",
+      "musicalKey": "G",
+      "tempo": 100,
+      "timeSignature": "4/4",
+      "tags": [
+        "praise",
+        "kingship",
+        "majesty",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "All [G]hail the power of [C]Jesus' [G]name!\nLet [D]angels [G]prostrate [D]fall;\nBring [G]forth the [D]royal [Em]dia[C]dem,\nAnd [G]crown Him [D]Lord of [G]all;\nBring [G]forth the [C]royal [G]diadem,\nAnd [C]crown Him [G]Lord [D]of [G]all!",
+          "cleanLyrics": "All hail the power of Jesus' name!\nLet angels prostrate fall;\nBring forth the royal diadem,\nAnd crown Him Lord of all;\nBring forth the royal diadem,\nAnd crown Him Lord of all!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "Ye [G]chosen seed of [C]Israel's [G]race,\nYe [D]ransomed [G]from the [D]fall,\nHail [G]Him who [D]saves you [Em]by His [C]grace,\nAnd [G]crown Him [D]Lord of [G]all;\nHail [G]Him who [C]saves you [G]by His grace,\nAnd [C]crown Him [G]Lord [D]of [G]all!",
+          "cleanLyrics": "Ye chosen seed of Israel's race,\nYe ransomed from the fall,\nHail Him who saves you by His grace,\nAnd crown Him Lord of all;\nHail Him who saves you by His grace,\nAnd crown Him Lord of all!"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "Let [G]every kindred, [C]every [G]tribe,\nOn [D]this ter[G]restrial [D]ball,\nTo [G]Him all [D]majesty [Em]as[C]cribe,\nAnd [G]crown Him [D]Lord of [G]all;\nTo [G]Him all [C]majesty [G]ascribe,\nAnd [C]crown Him [G]Lord [D]of [G]all!",
+          "cleanLyrics": "Let every kindred, every tribe,\nOn this terrestrial ball,\nTo Him all majesty ascribe,\nAnd crown Him Lord of all;\nTo Him all majesty ascribe,\nAnd crown Him Lord of all!"
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "O [G]that with yonder [C]sacred [G]throng\nWe [D]at His [G]feet may [D]fall!\nWe'll [G]join the [D]ever[Em]lasting [C]song,\nAnd [G]crown Him [D]Lord of [G]all;\nWe'll [G]join the [C]ever[G]lasting song,\nAnd [C]crown Him [G]Lord [D]of [G]all!",
+          "cleanLyrics": "O that with yonder sacred throng\nWe at His feet may fall!\nWe'll join the everlasting song,\nAnd crown Him Lord of all;\nWe'll join the everlasting song,\nAnd crown Him Lord of all!"
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_crown_him_with_many_crowns",
+      "slug": "crown-him-with-many-crowns",
+      "number": 9,
+      "title": "Crown Him with Many Crowns",
+      "subtitle": "Diademata",
+      "authors": [
+        "Matthew Bridges",
+        "Godfrey Thring"
+      ],
+      "composers": [
+        "George J. Elvey"
+      ],
+      "year": 1851,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Hymns of the Heart (1851)",
+      "musicalKey": "D",
+      "tempo": 100,
+      "timeSignature": "4/4",
+      "tags": [
+        "kingship",
+        "resurrection",
+        "praise",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Crown Him with [Bm]many [G]crowns,\nThe [D]Lamb upon His [A]throne;\nHark! [D]how the [G]heavenly [E7]anthem [A]drowns\nAll [D]music [A]but its [D]own!\nA[D]wake, my [G]soul, and [E7]sing\nOf [A]Him who [Bm]died for [E7]thee,\nAnd [D]hail Him [G]as thy [A]matchless [Bm]King\nThrough [G]all e[A]terni[D]ty.",
+          "cleanLyrics": "Crown Him with many crowns,\nThe Lamb upon His throne;\nHark! how the heavenly anthem drowns\nAll music but its own!\nAwake, my soul, and sing\nOf Him who died for thee,\nAnd hail Him as thy matchless King\nThrough all eternity."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Crown Him the [Bm]Lord of [G]love!\nBe[D]hold His hands and [A]side,\nRich [D]wounds, yet [G]visible [E7]a[A]bove,\nIn [D]beauty [A]glori[D]fied.\nNo [D]angel [G]in the [E7]sky\nCan [A]fully [Bm]bear that [E7]sight,\nBut [D]downward [G]bends his [A]burning [Bm]eye\nAt [G]mysteries [A]so [D]bright.",
+          "cleanLyrics": "Crown Him the Lord of love!\nBehold His hands and side,\nRich wounds, yet visible above,\nIn beauty glorified.\nNo angel in the sky\nCan fully bear that sight,\nBut downward bends his burning eye\nAt mysteries so bright."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]Crown Him the [Bm]Lord of [G]life!\nWho [D]triumphed o'er the [A]grave,\nWho [D]rose vic[G]torious [E7]in the [A]strife\nFor [D]those He [A]came to [D]save;\nHis [D]glories [G]now we [E7]sing\nWho [A]died, and [Bm]rose on [E7]high,\nWho [D]died e[G]ternal [A]life to [Bm]bring,\nAnd [G]lives that [A]death may [D]die.",
+          "cleanLyrics": "Crown Him the Lord of life!\nWho triumphed o'er the grave,\nWho rose victorious in the strife\nFor those He came to save;\nHis glories now we sing\nWho died, and rose on high,\nWho died eternal life to bring,\nAnd lives that death may die."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[D]Crown Him the [Bm]Lord of [G]years,\nThe [D]Potentate of [A]time,\nCre[D]ator [G]of the [E7]rolling [A]spheres,\nIn[D]effa[A]bly sub[D]lime!\nAll [D]hail, Re[G]deemer, [E7]hail!\nFor [A]Thou hast [Bm]died for [E7]me:\nThy [D]praise shall [G]never, [A]never [Bm]fail\nThrough[G]out e[A]terni[D]ty.",
+          "cleanLyrics": "Crown Him the Lord of years,\nThe Potentate of time,\nCreator of the rolling spheres,\nIneffably sublime!\nAll hail, Redeemer, hail!\nFor Thou hast died for me:\nThy praise shall never, never fail\nThroughout eternity."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_abide_with_me",
+      "slug": "abide-with-me",
+      "number": 10,
+      "title": "Abide with Me",
+      "subtitle": "Eventide",
+      "authors": [
+        "Henry F. Lyte"
+      ],
+      "composers": [
+        "William H. Monk"
+      ],
+      "year": 1847,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Hymns Ancient and Modern (1861)",
+      "musicalKey": "D",
+      "tempo": 76,
+      "timeSignature": "4/4",
+      "tags": [
+        "evening",
+        "comfort",
+        "presence",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[D]Abide with [A]me: fast [Bm]falls the [G]even[D]tide;\nThe darkness [G]deepens; [D]Lord, with [E7]me a[A]bide!\n[D]When other [A]helpers [Bm]fail, and [G]comforts [D]flee,\nHelp of the [G]helpless, [D]O a[A]bide with [D]me!",
+          "cleanLyrics": "Abide with me: fast falls the eventide;\nThe darkness deepens; Lord, with me abide!\nWhen other helpers fail, and comforts flee,\nHelp of the helpless, O abide with me!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[D]Swift to its [A]close ebbs [Bm]out life's [G]little [D]day;\nEarth's joys grow [G]dim, its [D]glories [E7]pass a[A]way;\n[D]Change and de[A]cay in [Bm]all a[G]round I [D]see;\nO Thou who [G]changest [D]not, a[A]bide with [D]me!",
+          "cleanLyrics": "Swift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO Thou who changest not, abide with me!"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[D]I need Thy [A]presence [Bm]every [G]passing [D]hour;\nWhat but Thy [G]grace can [D]foil the [E7]tempter's [A]power?\n[D]Who, like Thy[A]self, my [Bm]guide and [G]stay can [D]be?\nThrough cloud and [G]sunshine, [D]O a[A]bide with [D]me!",
+          "cleanLyrics": "I need Thy presence every passing hour;\nWhat but Thy grace can foil the tempter's power?\nWho, like Thyself, my guide and stay can be?\nThrough cloud and sunshine, O abide with me!"
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[D]Hold Thou Thy [A]cross be[Bm]fore my [G]closing [D]eyes;\nShine through the [G]gloom, and [D]point me [E7]to the [A]skies;\n[D]Heaven's morning [A]breaks, and [Bm]earth's vain [G]shadows [D]flee;\nIn life, in [G]death, O [D]Lord, a[A]bide with [D]me!",
+          "cleanLyrics": "Hold Thou Thy cross before my closing eyes;\nShine through the gloom, and point me to the skies;\nHeaven's morning breaks, and earth's vain shadows flee;\nIn life, in death, O Lord, abide with me!"
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_rock_of_ages",
+      "slug": "rock-of-ages",
+      "number": 11,
+      "title": "Rock of Ages",
+      "subtitle": "Toplady",
+      "authors": [
+        "Augustus M. Toplady"
+      ],
+      "composers": [
+        "Thomas Hastings"
+      ],
+      "year": 1776,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Gospel Magazine (1776)",
+      "musicalKey": "G",
+      "tempo": 80,
+      "timeSignature": "3/4",
+      "tags": [
+        "cross",
+        "grace",
+        "salvation",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[G]Rock of Ages, [C]cleft for [G]me,\n[D]Let me hide my[D7]self in [G]Thee;\n[C]Let the water [G]and the blood,\n[C]From Thy wounded [G]side which flowed,\n[G]Be of sin the [C]double [G]cure,\n[D]Save from wrath and [D7]make me [G]pure.",
+          "cleanLyrics": "Rock of Ages, cleft for me,\nLet me hide myself in Thee;\nLet the water and the blood,\nFrom Thy wounded side which flowed,\nBe of sin the double cure,\nSave from wrath and make me pure."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[G]Not the labor [C]of my [G]hands\n[D]Can fulfill Thy [D7]law's de[G]mands;\n[C]Could my zeal no [G]respite know,\n[C]Could my tears for[G]ever flow,\n[G]All for sin could [C]not a[G]tone;\n[D]Thou must save, and [D7]Thou a[G]lone.",
+          "cleanLyrics": "Not the labor of my hands\nCan fulfill Thy law's demands;\nCould my zeal no respite know,\nCould my tears forever flow,\nAll for sin could not atone;\nThou must save, and Thou alone."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[G]Nothing in my [C]hand I [G]bring,\n[D]Simply to Thy [D7]cross I [G]cling;\n[C]Naked, come to [G]Thee for dress;\n[C]Helpless, look to [G]Thee for grace;\n[G]Foul, I to the [C]fountain [G]fly;\n[D]Wash me, Savior, [D7]or I [G]die.",
+          "cleanLyrics": "Nothing in my hand I bring,\nSimply to Thy cross I cling;\nNaked, come to Thee for dress;\nHelpless, look to Thee for grace;\nFoul, I to the fountain fly;\nWash me, Savior, or I die."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[G]While I draw this [C]fleeting [G]breath,\n[D]When my eyes shall [D7]close in [G]death,\n[C]When I rise to [G]worlds unknown,\n[C]And behold Thee [G]on Thy throne,\n[G]Rock of Ages, [C]cleft for [G]me,\n[D]Let me hide my[D7]self in [G]Thee.",
+          "cleanLyrics": "While I draw this fleeting breath,\nWhen my eyes shall close in death,\nWhen I rise to worlds unknown,\nAnd behold Thee on Thy throne,\nRock of Ages, cleft for me,\nLet me hide myself in Thee."
+        }
+      ]
+    },
+    {
+      "id": "en_classic_hymns_praise_to_the_lord_the_almighty",
+      "slug": "praise-to-the-lord-the-almighty",
+      "number": 12,
+      "title": "Praise to the Lord, the Almighty",
+      "subtitle": "Lobe den Herren",
+      "authors": [
+        "Joachim Neander",
+        "Catherine Winkworth (trans.)"
+      ],
+      "composers": [
+        "Stralsund Gesangbuch (1665)"
+      ],
+      "year": 1863,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Chorale Book for England (1863)",
+      "musicalKey": "F",
+      "tempo": 100,
+      "timeSignature": "3/4",
+      "tags": [
+        "praise",
+        "adoration",
+        "providence",
+        "classic"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[F]Praise to the [Dm]Lord, the Al[C]mighty, the [F]King of cre[C]a[F]tion!\n[F]O my soul, [Dm]praise Him, for [C]He is thy [F]health and sal[C]va[F]tion!\n[F]All ye who [C]hear,\n[F]Now to His [Bb]temple draw [C]near;\n[F]Join me in [Bb]glad ado[C]ra[F]tion!",
+          "cleanLyrics": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise Him, for He is thy health and salvation!\nAll ye who hear,\nNow to His temple draw near;\nJoin me in glad adoration!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[F]Praise to the [Dm]Lord, who o'er [C]all things so [F]wondrously [C]reign[F]eth,\n[F]Shelters thee [Dm]under His [C]wings, yea, so [F]gently sus[C]tain[F]eth!\n[F]Hast thou not [C]seen\n[F]How thy de[Bb]sires e'er have [C]been\n[F]Granted in [Bb]what He or[C]dain[F]eth?",
+          "cleanLyrics": "Praise to the Lord, who o'er all things so wondrously reigneth,\nShelters thee under His wings, yea, so gently sustaineth!\nHast thou not seen\nHow thy desires e'er have been\nGranted in what He ordaineth?"
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[F]Praise to the [Dm]Lord, who doth [C]prosper thy [F]work and de[C]fend [F]thee;\n[F]Surely His [Dm]goodness and [C]mercy here [F]daily at[C]tend [F]thee.\n[F]Ponder a[C]new\n[F]What the Al[Bb]mighty can [C]do,\n[F]If with His [Bb]love He be[C]friend [F]thee.",
+          "cleanLyrics": "Praise to the Lord, who doth prosper thy work and defend thee;\nSurely His goodness and mercy here daily attend thee.\nPonder anew\nWhat the Almighty can do,\nIf with His love He befriend thee."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "[F]Praise to the [Dm]Lord! O let [C]all that is [F]in me a[C]dore [F]Him!\n[F]All that hath [Dm]life and breath, [C]come now with [F]praises be[C]fore [F]Him!\n[F]Let the A[C]men\n[F]Sound from His [Bb]people a[C]gain:\n[F]Gladly for [Bb]aye we a[C]dore [F]Him.",
+          "cleanLyrics": "Praise to the Lord! O let all that is in me adore Him!\nAll that hath life and breath, come now with praises before Him!\nLet the Amen\nSound from His people again:\nGladly for aye we adore Him."
+        }
+      ]
+    }
+  ]
+}

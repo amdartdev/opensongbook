@@ -1,0 +1,256 @@
+{
+  "format": "open-hymnal.collection.v1",
+  "id": "en_metrical_psalms",
+  "title": "Metrical Psalms & Classic Praise",
+  "abbreviation": "MPCP",
+  "language": "en",
+  "description": "Historic public-domain metrical psalms and classic hymns of praise rooted in Scripture.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-09T05:45:41Z",
+  "maintainers": [
+    "Community Contributors"
+  ],
+  "songCount": 4,
+  "songs": [
+    {
+      "id": "en_metrical_psalms_the_lords_my_shepherd",
+      "slug": "the-lords-my-shepherd",
+      "number": 1,
+      "title": "The Lord's My Shepherd",
+      "subtitle": "Psalm 23 (Crimond)",
+      "authors": [
+        "Scottish Psalter"
+      ],
+      "composers": [
+        "Jessie Seymour Irvine"
+      ],
+      "year": 1650,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Psalms of David in Meeter (Scottish Psalter, 1650)",
+      "musicalKey": "F",
+      "tempo": 84,
+      "timeSignature": "3/4",
+      "tags": [
+        "psalm",
+        "psalm-23",
+        "shepherd",
+        "comfort"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "The [F]Lord's my [Bb]Shepherd, [F]I'll not [C]want;\nHe [F]makes me [Dm]down to [C]lie\nIn [F]pastures [Bb]green; He [F]leadeth [Dm]me\nThe [Gm]quiet [C]waters [F]by.",
+          "cleanLyrics": "The Lord's my Shepherd, I'll not want;\nHe makes me down to lie\nIn pastures green; He leadeth me\nThe quiet waters by."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "My [F]soul He [Bb]doth re[F]store a[C]gain;\nAnd [F]me to [Dm]walk doth [C]make\nWith[F]in the [Bb]paths of [F]righteous[Dm]ness,\nE'en [Gm]for His [C]own name's [F]sake.",
+          "cleanLyrics": "My soul He doth restore again;\nAnd me to walk doth make\nWithin the paths of righteousness,\nE'en for His own name's sake."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "Yea, [F]though I [Bb]walk in [F]death's dark [C]vale,\nYet [F]will I [Dm]fear none [C]ill;\nFor [F]Thou art [Bb]with me, [F]and Thy [Dm]rod\nAnd [Gm]staff me [C]comfort [F]still.",
+          "cleanLyrics": "Yea, though I walk in death's dark vale,\nYet will I fear none ill;\nFor Thou art with me, and Thy rod\nAnd staff me comfort still."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "My [F]table [Bb]Thou hast [F]furnish[C]ed\nIn [F]presence [Dm]of my [C]foes;\nMy [F]head Thou [Bb]dost with [F]oil a[Dm]noint,\nAnd [Gm]my cup [C]over[F]flows.",
+          "cleanLyrics": "My table Thou hast furnished\nIn presence of my foes;\nMy head Thou dost with oil anoint,\nAnd my cup overflows."
+        },
+        {
+          "id": "v5",
+          "tag": "V5",
+          "label": "Verse 5",
+          "rawLyrics": "Good[F]ness and [Bb]mercy [F]all my [C]life\nShall [F]surely [Dm]follow [C]me;\nAnd [F]in God's [Bb]house for [F]ever[Dm]more\nMy [Gm]dwelling [C]place shall [F]be.",
+          "cleanLyrics": "Goodness and mercy all my life\nShall surely follow me;\nAnd in God's house for evermore\nMy dwelling place shall be."
+        }
+      ]
+    },
+    {
+      "id": "en_metrical_psalms_all_people_that_on_earth_do_dwell",
+      "slug": "all-people-that-on-earth-do-dwell",
+      "number": 2,
+      "title": "All People That on Earth Do Dwell",
+      "subtitle": "Psalm 100 (Old 100th)",
+      "authors": [
+        "William Kethe"
+      ],
+      "composers": [
+        "Louis Bourgeois"
+      ],
+      "year": 1561,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "Anglo-Genevan Psalter (1561)",
+      "musicalKey": "G",
+      "tempo": 96,
+      "timeSignature": "4/4",
+      "tags": [
+        "psalm",
+        "psalm-100",
+        "praise",
+        "thanksgiving"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "All [G]people [D]that on [Em]earth do [G]dwell,\nSing [C]to the [G]Lord with [D]cheerful [G]voice;\nHim [G]serve with [D]mirth, His [Em]praise forth [D]tell,\nCome [G]ye be[C]fore Him [D]and re[G]joice.",
+          "cleanLyrics": "All people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with mirth, His praise forth tell,\nCome ye before Him and rejoice."
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "Know [G]that the [D]Lord is [Em]God in[G]deed;\nWith[C]out our [G]aid He [D]did us [G]make;\nWe [G]are His [D]folk, He [Em]doth us [D]feed,\nAnd [G]for His [C]sheep He [D]doth us [G]take.",
+          "cleanLyrics": "Know that the Lord is God indeed;\nWithout our aid He did us make;\nWe are His folk, He doth us feed,\nAnd for His sheep He doth us take."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "O [G]enter [D]then His [Em]gates with [G]praise,\nAp[C]proach with [G]joy His [D]courts un[G]to;\nPraise, [G]laud, and [D]bless His [Em]name al[D]ways,\nFor [G]it is [C]seemly [D]so to [G]do.",
+          "cleanLyrics": "O enter then His gates with praise,\nApproach with joy His courts unto;\nPraise, laud, and bless His name always,\nFor it is seemly so to do."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "For [G]why? The [D]Lord our [Em]God is [G]good;\nHis [C]mercy [G]is for [D]ever [G]sure;\nHis [G]truth at [D]all times [Em]firmly [D]stood,\nAnd [G]shall from [C]age to [D]age en[G]dure.",
+          "cleanLyrics": "For why? The Lord our God is good;\nHis mercy is for ever sure;\nHis truth at all times firmly stood,\nAnd shall from age to age endure."
+        }
+      ]
+    },
+    {
+      "id": "en_metrical_psalms_o_god_our_help_in_ages_past",
+      "slug": "o-god-our-help-in-ages-past",
+      "number": 3,
+      "title": "O God, Our Help in Ages Past",
+      "subtitle": "Psalm 90 (St. Anne)",
+      "authors": [
+        "Isaac Watts"
+      ],
+      "composers": [
+        "William Croft"
+      ],
+      "year": 1719,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Psalms of David Imitated in the Language of the New Testament (1719)",
+      "musicalKey": "C",
+      "tempo": 92,
+      "timeSignature": "4/4",
+      "tags": [
+        "psalm",
+        "psalm-90",
+        "providence",
+        "eternity"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "O [C]God, our [G]help in [Am]ages [Em]past,\nOur [F]hope for [C]years to [G]come,\nOur [C]shelter [G]from the [Am]stormy [E7]blast,\nAnd [F]our e[G]ternal [C]home!",
+          "cleanLyrics": "O God, our help in ages past,\nOur hope for years to come,\nOur shelter from the stormy blast,\nAnd our eternal home!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "Un[C]der the [G]shadow [Am]of Thy [Em]throne\nThy [F]saints have [C]dwelt se[G]cure;\nSuf[C]ficient [G]is Thine [Am]arm a[E7]lone,\nAnd [F]our de[G]fense is [C]sure.",
+          "cleanLyrics": "Under the shadow of Thy throne\nThy saints have dwelt secure;\nSufficient is Thine arm alone,\nAnd our defense is sure."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "Be[C]fore the [G]hills in [Am]order [Em]stood,\nOr [F]earth re[C]ceived her [G]frame,\nFrom [C]ever[G]lasting [Am]Thou art [E7]God,\nTo [F]endless [G]years the [C]same.",
+          "cleanLyrics": "Before the hills in order stood,\nOr earth received her frame,\nFrom everlasting Thou art God,\nTo endless years the same."
+        },
+        {
+          "id": "v4",
+          "tag": "V4",
+          "label": "Verse 4",
+          "rawLyrics": "A [C]thousand [G]ages [Am]in Thy [Em]sight\nAre [F]like an [C]evening [G]gone;\nShort [C]as the [G]watch that [Am]ends the [E7]night\nBe[F]fore the [G]rising [C]sun.",
+          "cleanLyrics": "A thousand ages in Thy sight\nAre like an evening gone;\nShort as the watch that ends the night\nBefore the rising sun."
+        },
+        {
+          "id": "v5",
+          "tag": "V5",
+          "label": "Verse 5",
+          "rawLyrics": "O [C]God, our [G]help in [Am]ages [Em]past,\nOur [F]hope for [C]years to [G]come,\nBe [C]Thou our [G]guard while [Am]troubles [E7]last,\nAnd [F]our e[G]ternal [C]home!",
+          "cleanLyrics": "O God, our help in ages past,\nOur hope for years to come,\nBe Thou our guard while troubles last,\nAnd our eternal home!"
+        }
+      ]
+    },
+    {
+      "id": "en_metrical_psalms_joyful_joyful_we_adore_thee",
+      "slug": "joyful-joyful-we-adore-thee",
+      "number": 4,
+      "title": "Joyful, Joyful, We Adore Thee",
+      "subtitle": "Hymn to Joy",
+      "authors": [
+        "Henry van Dyke"
+      ],
+      "composers": [
+        "Ludwig van Beethoven"
+      ],
+      "year": 1911,
+      "language": "en",
+      "license": "Public Domain",
+      "copyright": "Public Domain",
+      "source": "The Poems of Henry van Dyke (1911)",
+      "musicalKey": "G",
+      "tempo": 112,
+      "timeSignature": "4/4",
+      "tags": [
+        "joy",
+        "praise",
+        "creation",
+        "adoration"
+      ],
+      "verseOrder": null,
+      "verses": [
+        {
+          "id": "v1",
+          "tag": "V1",
+          "label": "Verse 1",
+          "rawLyrics": "[G]Joyful, joyful, [D]we adore Thee,\n[G]God of glory, [D]Lord of love;\n[G]Hearts unfold like [D]flowers before Thee,\n[G]Opening to the [D]sun a[G]bove.\n[D]Melt the clouds of [G]sin and sadness;\n[D]Drive the dark of [G]doubt a[D]way;\n[G]Giver of im[D]mortal gladness,\n[G]Fill us with the [D]light of [G]day!",
+          "cleanLyrics": "Joyful, joyful, we adore Thee,\nGod of glory, Lord of love;\nHearts unfold like flowers before Thee,\nOpening to the sun above.\nMelt the clouds of sin and sadness;\nDrive the dark of doubt away;\nGiver of immortal gladness,\nFill us with the light of day!"
+        },
+        {
+          "id": "v2",
+          "tag": "V2",
+          "label": "Verse 2",
+          "rawLyrics": "[G]All Thy works with [D]joy surround Thee,\n[G]Earth and heaven re[D]flect Thy rays,\n[G]Stars and angels [D]sing around Thee,\n[G]Center of un[D]broken [G]praise.\n[D]Field and forest, [G]vale and mountain,\n[D]Flowery meadow, [G]flashing [D]sea,\n[G]Chanting bird and [D]flowing fountain\n[G]Call us to re[D]joice in [G]Thee.",
+          "cleanLyrics": "All Thy works with joy surround Thee,\nEarth and heaven reflect Thy rays,\nStars and angels sing around Thee,\nCenter of unbroken praise.\nField and forest, vale and mountain,\nFlowery meadow, flashing sea,\nChanting bird and flowing fountain\nCall us to rejoice in Thee."
+        },
+        {
+          "id": "v3",
+          "tag": "V3",
+          "label": "Verse 3",
+          "rawLyrics": "[G]Thou art giving [D]and forgiving,\n[G]Ever blessing, [D]ever blest,\n[G]Wellspring of the [D]joy of living,\n[G]Ocean depth of [D]happy [G]rest!\n[D]Thou our Father, [G]Christ our Brother,\n[D]All who live in [G]love are [D]Thine;\n[G]Teach us how to [D]love each other,\n[G]Lift us to the [D]joy di[G]vine.",
+          "cleanLyrics": "Thou art giving and forgiving,\nEver blessing, ever blest,\nWellspring of the joy of living,\nOcean depth of happy rest!\nThou our Father, Christ our Brother,\nAll who live in love are Thine;\nTeach us how to love each other,\nLift us to the joy divine."
+        }
+      ]
+    }
+  ]
+}
