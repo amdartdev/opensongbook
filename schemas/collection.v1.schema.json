@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-hymnal.org/schemas/collection.v1.schema.json",
+  "title": "Open Hymnal Collection (v1)",
+  "description": "Schema for both source collection.json metadata files and compiled collection JSON bundles.",
+  "oneOf": [
+    { "$ref": "#/$defs/sourceCollection" },
+    { "$ref": "#/$defs/compiledCollection" }
+  ],
+  "$defs": {
+    "baseProperties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z]{2,3}_[a-z0-9_]+$",
+        "description": "Unique collection identifier prefixed with language code (e.g., en_classic_hymns)."
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "abbreviation": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 16
+      },
+      "language": {
+        "type": "string",
+        "pattern": "^[a-z]{2,3}(?:-[A-Z]{2})?$"
+      },
+      "description": {
+        "type": "string",
+        "minLength": 1
+      },
+      "license": {
+        "type": "string",
+        "enum": [
+          "Public Domain",
+          "CC0-1.0",
+          "CC-BY-4.0",
+          "CC-BY-SA-4.0",
+          "Mixed Open Licenses"
+        ]
+      },
+      "version": {
+        "type": "string",
+        "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+      },
+      "maintainers": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sourceCollection": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "abbreviation",
+        "language",
+        "description",
+        "license",
+        "version",
+        "maintainers"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/baseProperties/id" },
+        "title": { "$ref": "#/$defs/baseProperties/title" },
+        "abbreviation": { "$ref": "#/$defs/baseProperties/abbreviation" },
+        "language": { "$ref": "#/$defs/baseProperties/language" },
+        "description": { "$ref": "#/$defs/baseProperties/description" },
+        "license": { "$ref": "#/$defs/baseProperties/license" },
+        "version": { "$ref": "#/$defs/baseProperties/version" },
+        "maintainers": { "$ref": "#/$defs/baseProperties/maintainers" }
+      }
+    },
+    "compiledCollection": {
+      "type": "object",
+      "required": [
+        "format",
+        "id",
+        "title",
+        "abbreviation",
+        "language",
+        "description",
+        "license",
+        "version",
+        "updatedAt",
+        "maintainers",
+        "songCount",
+        "songs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": "open-hymnal.collection.v1"
+        },
+        "id": { "$ref": "#/$defs/baseProperties/id" },
+        "title": { "$ref": "#/$defs/baseProperties/title" },
+        "abbreviation": { "$ref": "#/$defs/baseProperties/abbreviation" },
+        "language": { "$ref": "#/$defs/baseProperties/language" },
+        "description": { "$ref": "#/$defs/baseProperties/description" },
+        "license": { "$ref": "#/$defs/baseProperties/license" },
+        "version": { "$ref": "#/$defs/baseProperties/version" },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "maintainers": { "$ref": "#/$defs/baseProperties/maintainers" },
+        "songCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "songs": {
+          "type": "array",
+          "items": {
+            "$ref": "song.v1.schema.json"
+          }
+        }
+      }
+    }
+  }
+}

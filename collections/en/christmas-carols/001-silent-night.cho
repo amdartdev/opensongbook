@@ -1,0 +1,39 @@
+{title: Silent Night}
+{subtitle: Stille Nacht}
+{author: Joseph Mohr; John Freeman Young (trans.)}
+{composer: Franz Xaver Gruber}
+{key: C}
+{tempo: 66}
+{time: 6/8}
+{year: 1863}
+{language: en}
+{license: Public Domain}
+{source: Sunday School Service and Tune Book (1863)}
+{tags: christmas, nativity, peace, carol}
+
+{start_of_verse: Verse 1}
+[C]Silent night, holy night!
+[G]All is calm, [C]all is bright
+[F]Round yon Virgin, [C]Mother and Child,
+[F]Holy Infant, so [C]tender and mild,
+[G]Sleep in heavenly [Am]peace,
+[C]Sleep in [G]heavenly [C]peace.
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+[C]Silent night, holy night!
+[G]Shepherds quake [C]at the sight;
+[F]Glories stream from [C]heaven afar,
+[F]Heavenly hosts sing [C]Alleluia!
+[G]Christ the Savior is [Am]born!
+[C]Christ the [G]Savior is [C]born!
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+[C]Silent night, holy night!
+[G]Son of God, [C]love's pure light
+[F]Radiant beams from [C]Thy holy face,
+[F]With the dawn of re[C]deeming grace,
+[G]Jesus, Lord, at Thy [Am]birth,
+[C]Jesus, [G]Lord, at Thy [C]birth.
+{end_of_verse}

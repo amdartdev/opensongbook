@@ -1,0 +1,12 @@
+{
+  "id": "en_christmas_carols",
+  "title": "Traditional Christmas Carols",
+  "abbreviation": "TCC",
+  "language": "en",
+  "description": "Classic public-domain Christmas carols celebrating the Incarnation with verified historical lyrics and optional chords.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "maintainers": [
+    "Community Contributors"
+  ]
+}

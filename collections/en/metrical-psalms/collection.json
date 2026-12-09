@@ -1,0 +1,12 @@
+{
+  "id": "en_metrical_psalms",
+  "title": "Metrical Psalms & Classic Praise",
+  "abbreviation": "MPCP",
+  "language": "en",
+  "description": "Historic public-domain metrical psalms and classic hymns of praise rooted in Scripture.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "maintainers": [
+    "Community Contributors"
+  ]
+}

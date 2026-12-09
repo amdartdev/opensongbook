@@ -1,0 +1,31 @@
+name: Copyright / License Concern (Takedown)
+description: Report a song, translation, or arrangement that may not be Public Domain or properly open-licensed.
+title: "[Copyright Concern]: "
+labels: ["copyright", "priority"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We take copyright hygiene seriously. Verified copyright concerns are removed promptly.
+
+  - type: input
+    id: file_path
+    attributes:
+      label: Affected Song File Path(s)
+      placeholder: "e.g., collections/en/classic-hymns/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Copyright / Licensing Details
+      description: Please provide the copyright holder, publication year, or reason why this file should be removed or relicensed.
+    validations:
+      required: true
+
+  - type: input
+    id: reference
+    attributes:
+      label: Reference URL or Evidence (Optional)
+      placeholder: "e.g., Hymnary.org, Copyright Office record, or publisher page"

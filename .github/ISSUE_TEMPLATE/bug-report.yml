@@ -1,0 +1,33 @@
+name: Bug Report / Lyric or Chord Correction
+description: Report a lyric typo, chord mistake, broken metadata, or bug in the parser/validator/exporters.
+title: "[Fix]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Issue Category
+      options:
+        - Lyric typo or historical text correction
+        - Chord or musical metadata correction (key/tempo/time)
+        - Parser / Validator bug
+        - Exporter bug (JSON / OpenLyrics XML / ChordPro / SQLite)
+        - Documentation / Schema issue
+    validations:
+      required: true
+
+  - type: input
+    id: file_path
+    attributes:
+      label: Affected File Path(s)
+      placeholder: "e.g., collections/en/classic-hymns/001-amazing-grace.cho"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong and what should it be?
+      description: Provide the current text/behavior and the expected correction. For lyric changes, cite the historical source if applicable.
+    validations:
+      required: true

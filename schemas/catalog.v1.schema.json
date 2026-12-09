@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-hymnal.org/schemas/catalog.v1.schema.json",
+  "title": "Open Hymnal Catalog Manifest (v1)",
+  "description": "Root static catalog manifest (dist/manifest.json) listing all compiled collections and download artifacts.",
+  "type": "object",
+  "required": [
+    "format",
+    "catalogName",
+    "updatedAt",
+    "collections"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "open-hymnal.catalog.v1"
+    },
+    "catalogName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "globalArtifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "allSongsSqlite": {
+          "$ref": "#/$defs/artifactRef"
+        }
+      }
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/collectionEntry"
+      }
+    }
+  },
+  "$defs": {
+    "artifactRef": {
+      "type": "object",
+      "required": ["url", "sizeBytes", "sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!/)(?!https?://).+$",
+          "description": "Relative URL path from dist/ root (works on GitHub Pages, jsDelivr, R2, and file:// mirrors)."
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "collectionEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "abbreviation",
+        "language",
+        "description",
+        "songCount",
+        "license",
+        "version",
+        "updatedAt",
+        "sizeBytes",
+        "sha256",
+        "formats"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}_[a-z0-9_]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abbreviation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(?:-[A-Z]{2})?$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "songCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "license": {
+          "type": "string",
+          "enum": [
+            "Public Domain",
+            "CC0-1.0",
+            "CC-BY-4.0",
+            "CC-BY-SA-4.0",
+            "Mixed Open Licenses"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Size in bytes of the primary canonical JSON artifact."
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "SHA-256 checksum of the primary canonical JSON artifact."
+        },
+        "formats": {
+          "type": "object",
+          "required": ["json", "zip", "openlyrics", "chordpro", "sqlite"],
+          "additionalProperties": false,
+          "properties": {
+            "json": { "$ref": "#/$defs/artifactRef" },
+            "zip": { "$ref": "#/$defs/artifactRef" },
+            "openlyrics": { "$ref": "#/$defs/artifactRef" },
+            "chordpro": { "$ref": "#/$defs/artifactRef" },
+            "sqlite": { "$ref": "#/$defs/artifactRef" }
+          }
+        }
+      }
+    }
+  }
+}

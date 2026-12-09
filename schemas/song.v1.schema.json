@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-hymnal.org/schemas/song.v1.schema.json",
+  "title": "Open Hymnal Song (v1)",
+  "description": "Canonical JSON representation of a single song compiled from ChordPro (.cho).",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "authors",
+    "composers",
+    "language",
+    "license",
+    "copyright",
+    "tags",
+    "verses"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "description": "Stable unique identifier for the song within the catalog (e.g., en_classic_hymns_001_amazing_grace)."
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "URL-safe slug derived from the filename or title."
+    },
+    "number": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Optional hymnal or collection number."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": ["string", "null"]
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Lyricists or translators."
+    },
+    "composers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Tune composers or arrangers."
+    },
+    "year": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 2100,
+      "description": "Year of original publication or composition."
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:-[A-Z]{2})?$",
+      "description": "BCP-47 language tag (e.g., 'en', 'en-US')."
+    },
+    "license": {
+      "type": "string",
+      "enum": [
+        "Public Domain",
+        "CC0-1.0",
+        "CC-BY-4.0",
+        "CC-BY-SA-4.0"
+      ],
+      "description": "Approved open license identifier."
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable copyright or public domain attribution notice."
+    },
+    "source": {
+      "type": ["string", "null"],
+      "description": "Historical publication, hymnal, or repository source."
+    },
+    "musicalKey": {
+      "type": ["string", "null"],
+      "pattern": "^[A-G][#b]?m?$",
+      "description": "Original or default musical key (e.g., 'G', 'Bb', 'Em')."
+    },
+    "tempo": {
+      "type": ["integer", "null"],
+      "minimum": 20,
+      "maximum": 300,
+      "description": "Tempo in beats per minute (BPM)."
+    },
+    "timeSignature": {
+      "type": ["string", "null"],
+      "pattern": "^[1-9][0-9]?/[1-9][0-9]?$",
+      "description": "Time signature (e.g., '3/4', '4/4', '6/8')."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "verseOrder": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9]*$"
+      },
+      "description": "Optional playback/projection order of stanza tags (e.g., ['V1', 'C', 'V2', 'C'])."
+    },
+    "verses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/verse"
+      }
+    }
+  },
+  "$defs": {
+    "verse": {
+      "type": "object",
+      "required": ["id", "tag", "label", "rawLyrics", "cleanLyrics"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Lowercase OpenLyrics-compatible verse identifier (e.g., 'v1', 'c1', 'b1')."
+        },
+        "tag": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9]*$",
+          "description": "Short uppercase stanza tag (e.g., 'V1', 'C', 'B', 'P', 'T')."
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display label for the stanza (e.g., 'Verse 1', 'Chorus')."
+        },
+        "rawLyrics": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Lyrics preserving inline [Chord] annotations."
+        },
+        "cleanLyrics": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Plain lyrics with all [Chord] brackets stripped for projection and search."
+        }
+      }
+    }
+  }
+}

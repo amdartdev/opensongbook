@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Authoring Guide (ChordPro .cho Format)
+    url: https://github.com/amdartdev/opensongbook/blob/main/docs/AUTHORING_GUIDE.md
+    about: Learn how to format directives, stanza blocks, and inline chords.
+  - name: License & Public Domain Policy
+    url: https://github.com/amdartdev/opensongbook/blob/main/docs/LICENSE_POLICY.md
+    about: Check which licenses are accepted and how to verify Public Domain status.
+  - name: Consuming API & Static Feeds
+    url: https://github.com/amdartdev/opensongbook/blob/main/docs/CONSUMING_API.md
+    about: Code examples for TypeScript, Dart/Flutter, and Python.

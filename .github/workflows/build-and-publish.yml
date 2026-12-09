@@ -1,0 +1,67 @@
+name: Build and Publish Catalog
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate collections (strict)
+        run: python tools/validator.py --strict collections
+
+      - name: Run automated tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build multi-format catalog into dist/
+        run: python tools/build_catalog.py --collections collections --dist dist
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Package release archive (on version tags)
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: tar -czf open-hymnal-dist.tar.gz -C dist .
+
+      - name: Create GitHub Release (on version tags)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            open-hymnal-dist.tar.gz
+            dist/manifest.json
+            dist/sqlite/all-songs.sqlite
+
+  deploy-pages:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

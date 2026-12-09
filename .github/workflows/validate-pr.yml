@@ -1,0 +1,28 @@
+name: Validate Pull Request
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate all collections (strict mode)
+        run: python tools/validator.py --strict collections
+
+      - name: Run full automated test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Dry-run catalog build
+        run: python tools/build_catalog.py --collections collections --dist dist

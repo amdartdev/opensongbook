@@ -1,0 +1,12 @@
+{
+  "id": "en_classic_hymns",
+  "title": "Classic Public Domain Hymns",
+  "abbreviation": "CPDH",
+  "language": "en",
+  "description": "Timeless congregational hymns in the public domain with verified historical lyrics and optional inline chords.",
+  "license": "Public Domain",
+  "version": "1.0.0",
+  "maintainers": [
+    "Community Contributors"
+  ]
+}

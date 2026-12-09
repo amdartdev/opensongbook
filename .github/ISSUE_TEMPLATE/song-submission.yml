@@ -1,0 +1,97 @@
+name: Submit a Public Domain / Open-Licensed Song
+description: Submit a verified Public Domain or Creative Commons hymn, carol, or worship song without writing code.
+title: "[Song Submission]: "
+labels: ["song-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to the Open Hymnal Database!
+        **Important:** Only verified **Public Domain** (pre-1929) or explicitly open-licensed (**CC0-1.0**, **CC-BY-4.0**, **CC-BY-SA-4.0**) songs are accepted. Never submit CCLI-restricted or copyrighted commercial worship songs.
+
+  - type: input
+    id: title
+    attributes:
+      label: Song Title
+      placeholder: "e.g., Nearer, My God, to Thee"
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Lyricist / Author (and Translator if applicable)
+      placeholder: "e.g., Sarah F. Adams"
+    validations:
+      required: true
+
+  - type: input
+    id: composer
+    attributes:
+      label: Tune Composer (Optional)
+      placeholder: "e.g., Lowell Mason"
+
+  - type: input
+    id: year
+    attributes:
+      label: Original Publication Year
+      placeholder: "e.g., 1841 (must be < 1929 for Public Domain)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: Open License
+      options:
+        - Public Domain
+        - CC0-1.0
+        - CC-BY-4.0
+        - CC-BY-SA-4.0
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Verification Source (Hymnal / Publication / License URL)
+      description: Cite the historical hymnal (for Public Domain) or the author's open-license publication URL.
+      placeholder: "e.g., Hymns and Anthems (1841) / https://hymnary.org/..."
+    validations:
+      required: true
+
+  - type: input
+    id: language
+    attributes:
+      label: Language Code (BCP-47)
+      value: "en"
+    validations:
+      required: true
+
+  - type: input
+    id: collection
+    attributes:
+      label: Target Collection
+      placeholder: "e.g., en/classic-hymns, en/christmas-carols, en/metrical-psalms"
+    validations:
+      required: true
+
+  - type: textarea
+    id: lyrics
+    attributes:
+      label: Lyrics (Optional inline [Chords] in ChordPro format)
+      description: Paste the verified lyrics separated by stanza labels (Verse 1, Chorus, etc.). Chords are optional.
+      placeholder: |
+        Verse 1:
+        Nearer, my God, to Thee,
+        Nearer to Thee!
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: legal_confirmation
+    attributes:
+      label: Copyright & License Confirmation
+      options:
+        - label: I confirm this text is verified Public Domain (pre-1929) or explicitly released under the selected Creative Commons license, and is NOT a copyrighted modern arrangement or CCLI-restricted song.
+          required: true
