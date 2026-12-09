@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 from datetime import datetime, timezone
 import hashlib
+import html
 import json
 from pathlib import Path
 import shutil
@@ -117,7 +118,96 @@ def build_catalog(
     manifest_path = dist_root / "manifest.json"
     manifest_bytes = (json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
     manifest_path.write_bytes(manifest_bytes)
+
+    index_path = dist_root / "index.html"
+    index_path.write_text(_render_index_html(manifest), encoding="utf-8")
     return manifest
+
+
+def _render_index_html(manifest: dict[str, Any]) -> str:
+    """Render a clean static landing page at dist/index.html for GitHub Pages."""
+    title = html.escape(manifest["catalogName"])
+    updated_at = html.escape(manifest["updatedAt"])
+    all_sqlite = manifest["globalArtifacts"]["allSongsSqlite"]
+    total_songs = sum(c["songCount"] for c in manifest["collections"])
+
+    rows_html: list[str] = []
+    for col in manifest["collections"]:
+        fmts = col["formats"]
+        links = " &middot; ".join(
+            [
+                f'<a href="{html.escape(fmts["json"]["url"])}">JSON</a>',
+                f'<a href="{html.escape(fmts["zip"]["url"])}">ZIP</a>',
+                f'<a href="{html.escape(fmts["openlyrics"]["url"])}">OpenLyrics 0.9</a>',
+                f'<a href="{html.escape(fmts["chordpro"]["url"])}">ChordPro</a>',
+                f'<a href="{html.escape(fmts["sqlite"]["url"])}">SQLite</a>',
+            ]
+        )
+        rows_html.append(
+            "        <tr>\n"
+            f"          <td><strong>{html.escape(col['title'])}</strong><br>"
+            f"<code>{html.escape(col['id'])}</code></td>\n"
+            f"          <td>{html.escape(col['language'])}</td>\n"
+            f"          <td>{col['songCount']}</td>\n"
+            f"          <td>{html.escape(col['license'])}</td>\n"
+            f"          <td>v{html.escape(col['version'])}</td>\n"
+            f"          <td>{links}</td>\n"
+            "        </tr>"
+        )
+
+    rows_block = "\n".join(rows_html)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <style>
+    :root {{ color-scheme: light dark; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }}
+    body {{ max-width: 960px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; }}
+    h1 {{ margin-bottom: 0.25rem; }}
+    .meta {{ opacity: 0.75; margin-top: 0; }}
+    .cards {{ display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0; }}
+    .btn {{ display: inline-block; padding: 0.55rem 0.9rem; border: 1px solid currentColor; border-radius: 6px; text-decoration: none; font-weight: 600; }}
+    table {{ width: 100%; border-collapse: collapse; margin-top: 1rem; }}
+    th, td {{ text-align: left; padding: 0.65rem 0.5rem; border-bottom: 1px solid rgba(128,128,128,0.3); vertical-align: top; }}
+    code {{ font-size: 0.85em; opacity: 0.8; }}
+    footer {{ margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75; }}
+  </style>
+</head>
+<body>
+  <h1>{title}</h1>
+  <p class="meta">Open-source, app-agnostic Public Domain &amp; open-licensed Christian songs &amp; hymns &middot; {len(manifest['collections'])} collections &middot; {total_songs} songs &middot; Updated {updated_at}</p>
+
+  <div class="cards">
+    <a class="btn" href="manifest.json">manifest.json</a>
+    <a class="btn" href="{html.escape(all_sqlite['url'])}">all-songs.sqlite ({all_sqlite['sizeBytes']:,} bytes)</a>
+    <a class="btn" href="https://github.com/amdartdev/opensongbook">GitHub Repository</a>
+  </div>
+
+  <h2>Collections</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Collection</th>
+        <th>Lang</th>
+        <th>Songs</th>
+        <th>License</th>
+        <th>Version</th>
+        <th>Downloads</th>
+      </tr>
+    </thead>
+    <tbody>
+{rows_block}
+    </tbody>
+  </table>
+
+  <footer>
+    Format: <code>{html.escape(manifest['format'])}</code> &middot; All download URLs in <code>manifest.json</code> are relative and verified with SHA-256 checksums.
+  </footer>
+</body>
+</html>
+"""
 
 
 def main(argv: list[str] | None = None) -> int:
